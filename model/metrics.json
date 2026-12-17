@@ -1,0 +1,30 @@
+{
+  "best_model": "Random Forest",
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.7395,
+      "precision": 0.506,
+      "recall": 0.7834,
+      "f1": 0.6149,
+      "roc_auc": 0.8405,
+      "cv_roc_auc": 0.8455,
+      "best_params": {
+        "clf__C": 10
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.7551,
+      "precision": 0.5261,
+      "recall": 0.7807,
+      "f1": 0.6286,
+      "roc_auc": 0.8418,
+      "cv_roc_auc": 0.8478,
+      "best_params": {
+        "clf__max_depth": 10,
+        "clf__min_samples_leaf": 5,
+        "clf__n_estimators": 400
+      }
+    }
+  },
+  "churn_rate": 0.2654
+}
